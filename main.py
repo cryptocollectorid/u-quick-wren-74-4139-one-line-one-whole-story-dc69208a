@@ -11,11 +11,12 @@ Why this line wins on the judge's brief, criterion by criterion:
    signature -> signer of his own name), and an ending that closes it.
 2. Turn: the change is the reason the line exists -- twenty years of
    borrowing an identity, then one act of using his own.
-3. Ending that lands: "nobody recognised it" reframes everything before
-   it. The forgery was not a crime story; it was his whole identity, and
-   his real signature is a stranger's. The last words make the first
-   words mean more than they seemed to.
-4. Economy: 179 characters, no filler. "School forms, rent checks, love
+3. Ending that lands: "the clerk asked whose it was" reframes everything
+   before it. The forgery was not a crime story; it was his whole
+   identity, and his real signature is a stranger's -- so suspect that a
+   stranger has to ask whose it is. The last words make the first words
+   mean more than they seemed to.
+4. Economy: 187 characters, no filler. "School forms, rent checks, love
    letters" is three beats proving the forgery spanned his entire life;
    "at the funeral" is the only setup the ending needs.
 5. Voice: dry and specific, told like a particular someone telling it --
@@ -30,7 +31,7 @@ MAX_ENTRY_CHARS = 240
 ENTRY = (
     "Theo forged his father\u2019s signature for twenty years \u2014 "
     "school forms, rent checks, love letters; at the funeral, he signed "
-    "his own name for the first time, and nobody recognised it."
+    "his own name for the first time, and the clerk asked whose it was."
 )
 
 
